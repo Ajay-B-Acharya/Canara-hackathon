@@ -14,7 +14,10 @@ import {
   Settings,
   Sparkles,
   Zap,
-  PieChart, //$$$$$$
+  PieChart,
+  PiggyBank,
+  Trophy,
+  Handshake,
 } from "lucide-react";
 import api from "../../lib/api";
 import { formatMonthKey, monthTitle } from "../../lib/budget";
@@ -22,10 +25,13 @@ import { useAuth } from "../../context/useAuth";
 
 const navItems = [
   { to: "/dashboard/overview", label: "Overview", icon: LayoutDashboard },
-  { to: "/dashboard/analysis", label: "Analysis", icon: PieChart }, //$$$$$$
+  { to: "/dashboard/analysis", label: "Analysis", icon: PieChart },
   { to: "/dashboard/affordability", label: "Affordability AI", icon: Sparkles },
   { to: "/dashboard/calendar", label: "Calendar", icon: CalendarDays },
   { to: "/dashboard/transactions", label: "Transactions", icon: ReceiptText },
+  { to: "/dashboard/budget-categories", label: "Budget Categories", icon: PiggyBank },
+  { to: "/dashboard/challenges", label: "Challenges", icon: Trophy },
+  { to: "/dashboard/loans", label: "Friend Loans", icon: Handshake },
   { to: "/dashboard/settings", label: "Settings", icon: Settings },
 ];
 
